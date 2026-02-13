@@ -1,0 +1,19 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/UIStylesheet.uss?fileID=7433441132597879392&amp;guid=103f83b4c9ebe5b488388173c2d0a923&amp;type=3#UIStylesheet"/>
+    <ui:VisualElement name="Container" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI%20Toolkit/imgs/fondo%20juego.png?fileID=21300000&amp;guid=cbe3fa04a4f1f494781b4c493033aef0&amp;type=3#fondo juego&quot;);">
+        <ui:VisualElement name="container-titulo" class="container title-container" style="background-color: rgba(255, 255, 255, 0); background-image: url(&quot;project://database/Assets/UI%20Toolkit/imgs/containerTitulo.png?fileID=8594596292991499596&amp;guid=377c9cc01d55e694182c04ff925edb51&amp;type=3#containerTitulo_0&quot;);">
+            <ui:VisualElement name="titulo" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI%20Toolkit/imgs/logoTransparente.png?fileID=21300000&amp;guid=fa3423fea680eb14683aab894bd3d0f7&amp;type=3#logoTransparente&quot;); width: 590px; justify-content: center; align-self: center; bottom: -37px; left: auto; right: -20px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="container-botones" class="bttn-container" style="background-image: url(&quot;project://database/Assets/UI%20Toolkit/imgs/containerBotones.png?fileID=-9142994817931828258&amp;guid=c72caec428412fa4282aca41fd8e5f4a&amp;type=3#containerBotones_0&quot;);">
+            <ui:GroupBox name="lista-botones" style="align-content: flex-start; position: relative;">
+                <ui:Button text="Nueva Partida" name="bttn-nueva-partida" class="button"/>
+                <ui:Button text="Cargar Partida" name="bttn-reanudar-partida" class="button"/>
+                <ui:Button text="Opciones" name="bttn-opciones" class="button"/>
+                <ui:Button text="Accesibilidad" name="bttn-accesibilidad" class="button"/>
+                <ui:Button text="Creditos" name="bttn-creditos" class="button"/>
+                <ui:Button text="Salir del juego" name="bttn-salir" class="button"/>
+            </ui:GroupBox>
+        </ui:VisualElement>
+        <ui:VisualElement name="logo" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI%20Toolkit/imgs/fisheye%20logo.png?fileID=21300000&amp;guid=3e6dd9f6b8655e844bf3946438ad37d9&amp;type=3#fisheye logo&quot;); transform-origin: left bottom; width: 226px; height: 311px; min-height: 0; max-height: 360px; position: absolute; top: auto; left: 12px; bottom: 7px; aspect-ratio: 1; max-width: 332px;"/>
+    </ui:VisualElement>
+</ui:UXML>

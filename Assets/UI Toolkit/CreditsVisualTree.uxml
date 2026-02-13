@@ -1,0 +1,43 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/UIStylesheet.uss?fileID=7433441132597879392&amp;guid=103f83b4c9ebe5b488388173c2d0a923&amp;type=3#UIStylesheet"/>
+    <ui:VisualElement name="Container" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI%20Toolkit/imgs/fondo%20juego.png?fileID=21300000&amp;guid=cbe3fa04a4f1f494781b4c493033aef0&amp;type=3#fondo juego&quot;); width: 100%; height: 100%;">
+        <ui:VisualElement name="ContainerCredits" style="flex-grow: 0; background-color: rgb(207, 207, 254); justify-content: flex-start; align-items: flex-start; width: 1745px; height: 798px; align-self: center; align-content: flex-start; aspect-ratio: auto; position: relative; min-height: 0; max-height: 950px; flex-direction: row; flex-wrap: nowrap; flex-shrink: 0; top: 150px; bottom: auto; border-top-left-radius: 45px; border-top-right-radius: 45px; border-bottom-right-radius: 45px; border-bottom-left-radius: 45px; border-top-width: 10px; border-right-width: 10px; border-bottom-width: 10px; border-left-width: 10px; border-left-color: rgb(0, 0, 0); border-right-color: rgb(0, 0, 0); border-top-color: rgb(0, 0, 0); border-bottom-color: rgb(0, 0, 0); transform-origin: center; scale: 1 1.1; margin-top: 13px; padding-top: -5px;">
+            <ui:GroupBox style="transform-origin: center; scale: 1 1; margin-bottom: 6px; padding-bottom: 5px; margin-left: 39px; margin-right: 324px; margin-top: 281px; height: 499px;">
+                <ui:Button text="" name="returnButton" class="bttn-round button" style="position: absolute; top: -254px; left: 0; background-image: url(&quot;project://database/Assets/UI%20Toolkit/imgs/arrowBack%201.png?fileID=5226999690568752583&amp;guid=1b918aad96daa864690367a3b164d760&amp;type=3#arrowBack 1_0&quot;); background-size: 70% 50%; font-size: 0; height: 100px; width: 110px;"/>
+                <ui:VisualElement name="logo" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/UI%20Toolkit/imgs/fisheye%20logo.png?fileID=21300000&amp;guid=3e6dd9f6b8655e844bf3946438ad37d9&amp;type=3#fisheye logo&quot;); background-size: 100% 100%; height: 189px; position: absolute; width: 135px; top: auto; left: -5px; bottom: 32px;"/>
+            </ui:GroupBox>
+            <ui:VisualElement name="gridTrabajadores" class="grid-cargos" style="flex-grow: 1; align-items: center; height: 778px;">
+                <ui:VisualElement name="fila1" class="row" style="flex-grow: 1;">
+                    <ui:GroupBox name="trabajador1" class="trabajador" style="position: relative;">
+                        <ui:Label text="Director" name="" class="cargo"/>
+                        <ui:Label text="Mikel &#10;Ostolozaga" class="nombre"/>
+                    </ui:GroupBox>
+                    <ui:GroupBox name="trabajador2" class="trabajador" style="position: relative;">
+                        <ui:Label text="Animador" name="" class="cargo"/>
+                        <ui:Label text="Mikel &#10;Ostolozaga" class="nombre"/>
+                    </ui:GroupBox>
+                </ui:VisualElement>
+                <ui:VisualElement name="fila2" class="row" style="flex-grow: 1;">
+                    <ui:GroupBox name="trabajador3" class="trabajador" style="position: relative;">
+                        <ui:Label text="Sonido" name="" class="cargo"/>
+                        <ui:Label text="Mikel &#10;Ostolozaga" class="nombre"/>
+                    </ui:GroupBox>
+                    <ui:GroupBox name="trabajador4" class="trabajador" style="position: relative;">
+                        <ui:Label text="Compositor" name="" class="cargo"/>
+                        <ui:Label text="Mikel &#10;Ostolozaga" class="nombre"/>
+                    </ui:GroupBox>
+                </ui:VisualElement>
+                <ui:VisualElement name="fila3" class="row" style="flex-grow: 1;">
+                    <ui:GroupBox name="trabajador5" class="trabajador" style="position: relative;">
+                        <ui:Label text="Programador" name="" class="cargo"/>
+                        <ui:Label text="Mikel &#10;Ostolozaga" class="nombre"/>
+                    </ui:GroupBox>
+                    <ui:GroupBox name="trabajador6" class="trabajador" style="position: relative;">
+                        <ui:Label text="Diseño" name="" class="cargo"/>
+                        <ui:Label text="Mikel &#10;Ostolozaga" class="nombre"/>
+                    </ui:GroupBox>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

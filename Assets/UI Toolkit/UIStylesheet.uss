@@ -1,0 +1,109 @@
+.title-container {
+    transform-origin: left top;
+    scale: 1 1;
+    top: -102px;
+    left: -336px;
+    position: absolute;
+    flex-grow: 1;
+    width: 1241px;
+    height: 514px;
+}
+
+.button {
+    width: 481px;
+    top: 57px;
+    left: auto;
+    height: 72px;
+    margin-bottom: 16px;
+    margin-left: -7px;
+    font-size: 36px;
+    -unity-font-style: bold;
+    background-color: rgb(234, 218, 49);
+    border-top-width: 7px;
+    border-right-width: 7px;
+    border-bottom-width: 7px;
+    border-left-width: 7px;
+    border-top-left-radius: 45px;
+    border-top-right-radius: 45px;
+    border-bottom-right-radius: 45px;
+    border-bottom-left-radius: 45px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+    right: -189px;
+}
+
+.button:hover {
+    background-color: rgb(234, 174, 45);
+}
+
+.bttn-container {
+    bottom: -128px;
+    right: -195px;
+    position: absolute;
+    width: 901px;
+    height: 757px;
+}
+
+.credits-container {
+}
+
+.bttn-round {
+    width: 70px;
+    height: 65px;
+    border-radius: 50%;
+    background-color: rgb(234, 218, 49);
+    border-width: 0;
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+}
+
+.cargo {
+    font-size: 40px;
+    -unity-text-align: upper-center;
+    padding-bottom: 0;
+    margin-bottom: 20px;
+}
+
+.nombre {
+    font-size: 40px;
+    -unity-font-style: bold;
+    -unity-text-align: upper-center;
+}
+
+.trabajador {
+    padding-right: 0;
+    margin-right: 150px;
+    margin-left: 150px;
+    margin-top: 80px;
+}
+
+.grid-cargos {
+}
+
+.row {
+    flex-direction: row;
+    bottom: 50px;
+}
+
+.accesibility-container {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-width: 8px;
+    border-right-width: 8px;
+    border-bottom-width: 8px;
+    border-left-width: 8px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+}
